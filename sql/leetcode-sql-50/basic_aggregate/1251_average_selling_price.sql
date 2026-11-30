@@ -4,15 +4,15 @@
 -- Pattern:    LEFT JOIN on a date range + weighted average
 -- Notes:      - Approach: Output → Granularity → Data → Table connection → Calculation →
 --               Edge cases.
---             - LEFT JOIN on multiple conditions: match product_id between Prices
+--             - Learnt to LEFT JOIN on multiple conditions: match product_id between Prices
 --               and UnitsSold, and check that purchase_date falls between start_date and
 --               end_date, so each sale is matched to the correct price.
---             - LEFT JOIN keeps products that have no matching sales.
+--             - Used LEFT JOIN to keep products that have no matching sales.
 --             - Revenue per sale = price * units. Weighted average selling price =
 --               SUM(price * units) / SUM(units), with GROUP BY product_id to get one
 --               average per product.
---             - ROUND() rounds the average selling price to 2 decimal places.
---             - COALESCE() returns 0 instead of NULL for products with no sales.
+--             - Used ROUND() to round the average selling price to 2 decimal places.
+--             - Used COALESCE() to return 0 instead of NULL for products with no sales.
 
 SELECT p.product_id, COALESCE(ROUND(SUM(p.price * u.units) / SUM(u.units), 2), 0) AS average_price FROM Prices p
 LEFT JOIN UnitsSold u

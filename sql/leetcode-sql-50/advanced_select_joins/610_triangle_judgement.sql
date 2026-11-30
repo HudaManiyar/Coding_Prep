@@ -2,11 +2,11 @@
 -- Link:       https://leetcode.com/problems/triangle-judgement/
 -- Difficulty: Easy
 -- Pattern:    CASE WHEN (triangle inequality)
--- Notes:      - CASE statements return a value based on conditions.
---             - Combine conditions in CASE WHEN with AND (not commas), so every rule must
---               pass before returning 'Yes', instead of a single match being enough.
---             - CASE expressions can be nested: check that all sides are positive first,
---               then the triangle inequality. A single flat CASE WHEN
+-- Notes:      - Learnt CASE statements.
+--             - Learnt to combine conditions in CASE WHEN with AND (not commas), so every
+--               rule must pass before returning 'Yes', instead of a single match being enough.
+--             - Learnt that CASE expressions can be nested: check that all sides are
+--               positive first, then the triangle inequality. A single flat CASE WHEN
 --               with AND does the same job.
 
 # 1

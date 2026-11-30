@@ -2,7 +2,7 @@
 -- Link:       https://leetcode.com/problems/not-boring-movies/
 -- Difficulty: Easy
 -- Pattern:    Modulo filter + ORDER BY
--- Notes:      The modulo operator (%) finds odd numbers: id % 2 != 0.
+-- Notes:      Learnt to use the modulo operator (%) to find odd numbers.
 
 SELECT * FROM   Cinema
 WHERE id%2 != 0 AND description != 'boring'

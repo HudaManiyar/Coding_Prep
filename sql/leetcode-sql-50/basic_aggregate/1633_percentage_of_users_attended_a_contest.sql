@@ -2,17 +2,17 @@
 -- Link:       https://leetcode.com/problems/percentage-of-users-attended-a-contest/
 -- Difficulty: Easy
 -- Pattern:    Percentage with a scalar subquery (or CROSS JOIN) as the denominator
--- Notes:      - When the denominator is a single value that doesn't need to be
+-- Notes:      - Learnt that when the denominator is a single value that doesn't need to be
 --               matched row by row with Register, it can come from a scalar subquery
 --               inside the calculation.
---             - A JOIN isn't needed just because two tables are involved.
+--             - Learnt that a JOIN isn't needed just because two tables are involved.
 --               First check whether rows from both tables actually need to be matched.
 --             - COUNT(*) works here because each row in Register is one registration, and
 --               the composite key (contest_id, user_id) prevents duplicate registrations
 --               for the same user in the same contest.
---             - ORDER BY with multiple columns sorts in the order written, and
+--             - Learnt that ORDER BY with multiple columns sorts in the order written, and
 --               each later column breaks ties.
---             - (Solution #2) CROSS JOIN can attach a single calculated value,
+--             - Learnt (solution #2) that CROSS JOIN can attach a single calculated value,
 --               like a total count, to every row of another table so it can be used in
 --               grouped calculations.
 

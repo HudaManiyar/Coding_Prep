@@ -2,14 +2,14 @@
 -- Link:       https://leetcode.com/problems/biggest-single-number/
 -- Difficulty: Easy
 -- Pattern:    GROUP BY + HAVING in a subquery, then MAX() or a scalar subquery
--- Notes:      - HAVING can't nest aggregate functions, e.g. MAX(COUNT(num) = 1),
+-- Notes:      - Learnt that HAVING can't nest aggregate functions, e.g. MAX(COUNT(num) = 1),
 --               because GROUP BY already aggregates per group and SQL doesn't allow
 --               nested group functions that way.
---             - A subquery in FROM must have an alias in MySQL,
+--             - Learnt that a subquery in FROM must have an alias in MySQL,
 --               e.g. FROM (...) AS single_value, so it can be treated like a table.
---             - SELECT num ... ORDER BY num DESC LIMIT 1 at the top level returns 0 rows,
---               not a row with NULL, when no number appears only once.
---             - Wrapping that query in SELECT (...) AS num makes it a scalar
+--             - Learnt that SELECT num ... ORDER BY num DESC LIMIT 1 at the top level
+--               returns 0 rows, not a row with NULL, when no number appears only once.
+--             - Learnt that wrapping that query in SELECT (...) AS num makes it a scalar
 --               subquery, which returns NULL when nothing matches (like MAX() over an
 --               empty set).
 
