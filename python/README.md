@@ -11,3 +11,4 @@ Python practice problems and solutions.
 | [array123](https://codingbat.com/prob/p193604) | Warmup-2 | Sliding window with list slicing | [py](codingbat/warmup_2/array123.py) |
 | [last2](https://codingbat.com/prob/p145834) | Warmup-2 | Sliding window to count substring matches | [py](codingbat/warmup_2/last2.py) |
 | [string_match](https://codingbat.com/prob/p182414) | Warmup-2 | Compare length-2 windows in two strings | [py](codingbat/warmup_2/string_match.py) |
+| [sum2](https://codingbat.com/prob/p192589) | List-1 | Built-in sum() on a slice | [py](codingbat/list_1/sum2.py) |
