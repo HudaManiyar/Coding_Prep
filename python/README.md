@@ -10,3 +10,4 @@ Python practice problems and solutions.
 | [string_splosion](https://codingbat.com/prob/p118366) | Warmup-2 | Concatenate growing prefixes (slicing) | [py](codingbat/warmup_2/string_splosion.py) |
 | [array123](https://codingbat.com/prob/p193604) | Warmup-2 | Sliding window with list slicing | [py](codingbat/warmup_2/array123.py) |
 | [last2](https://codingbat.com/prob/p145834) | Warmup-2 | Sliding window to count substring matches | [py](codingbat/warmup_2/last2.py) |
+| [string_match](https://codingbat.com/prob/p182414) | Warmup-2 | Compare length-2 windows in two strings | [py](codingbat/warmup_2/string_match.py) |
