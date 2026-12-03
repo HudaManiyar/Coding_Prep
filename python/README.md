@@ -13,3 +13,4 @@ Python practice problems and solutions.
 | [string_match](https://codingbat.com/prob/p182414) | Warmup-2 | Compare length-2 windows in two strings | [py](codingbat/warmup_2/string_match.py) |
 | [sum2](https://codingbat.com/prob/p192589) | List-1 | Built-in sum() on a slice | [py](codingbat/list_1/sum2.py) |
 | [xyz_there](https://codingbat.com/prob/p149391) | String-2 | Sliding window with a previous-character check | [py](codingbat/string_2/xyz_there.py) |
+| [sum67](https://codingbat.com/prob/p108886) | List-2 | while loop with variable-size jumps | [py](codingbat/list_2/sum67.py) |
