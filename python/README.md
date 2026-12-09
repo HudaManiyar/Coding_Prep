@@ -15,3 +15,4 @@ Python practice problems and solutions.
 | [xyz_there](https://codingbat.com/prob/p149391) | String-2 | Sliding window with a previous-character check | [py](codingbat/string_2/xyz_there.py) |
 | [sum67](https://codingbat.com/prob/p108886) | List-2 | while loop with variable-size jumps | [py](codingbat/list_2/sum67.py) |
 | [has22](https://codingbat.com/prob/p119308) | List-2 | Compare each element with the next one | [py](codingbat/list_2/has22.py) |
+| [centered_average](https://codingbat.com/prob/p126968) | List-2 | Total minus max and min, then integer division | [py](codingbat/list_2/centered_average.py) |
