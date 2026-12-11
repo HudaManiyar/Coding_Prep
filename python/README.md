@@ -17,3 +17,4 @@ Python practice problems and solutions.
 | [has22](https://codingbat.com/prob/p119308) | List-2 | Compare each element with the next one | [py](codingbat/list_2/has22.py) |
 | [centered_average](https://codingbat.com/prob/p126968) | List-2 | Total minus max and min, then integer division | [py](codingbat/list_2/centered_average.py) |
 | [lone_sum](https://codingbat.com/prob/p143951) | Logic-2 | Conditional expressions added together | [py](codingbat/logic_2/lone_sum.py) |
+| [no_teen_sum](https://codingbat.com/prob/p100347) | Logic-2 | Helper function applied to each value | [py](codingbat/logic_2/no_teen_sum.py) |
